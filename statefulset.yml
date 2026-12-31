@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: bank-container
-          image: 324908171224.dkr.ecr.us-east-1.amazonaws.com/bank:db
+          image: 838321924439.dkr.ecr.us-east-1.amazonaws.com/bank:db
           ports:
             - name: mysql
               containerPort: 3306
@@ -45,4 +45,4 @@ spec:
           - ReadWriteOnce      # EBS can attach to only ONE node at a time
         resources:
           requests:
-            storage: 1Gi
+            storage: 5Gi
